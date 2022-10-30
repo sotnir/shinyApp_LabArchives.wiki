@@ -17,7 +17,7 @@ Instructions for how to create an account can be accessed [here](https://sotnir-
 
 After signing in you may or may not view the calendar of research MRI slots immediately. If not, you will need to click on your name at the top right and select "Switch Organizations": 
 
-<img src="img/switch-org.png" alt="Switch Organization" width="50%"/>
+![Switch Organization](https://github.com/yukaizou2015/shinyApp_LabArchives/blob/main/img/switch-org.png)
 
 This will open up a window where you can choose which organization to view. Select “Southampton Research MRI”, and you should be able to view the calendar.
 
@@ -25,11 +25,12 @@ This will open up a window where you can choose which organization to view. Sele
 
 To create new report, follow the steps below:
 
-<img src="img/booking-system-quickstart.png" alt="Quickstart" width="50%"/>
+![Quickstart](https://github.com/yukaizou2015/shinyApp_LabArchives/blob/main/img/booking-system-quickstart.png)
+
 
 # Workflow and Expected Logistics
 
-<img src="img/scheduling-workflow.png" alt="Scheduling Workflow" width="50%"/>
+![Scheduling Workflow](https://github.com/yukaizou2015/shinyApp_LabArchives/blob/main/img/scheduling-workflow.png)
 
 Expected logistics are:
 
