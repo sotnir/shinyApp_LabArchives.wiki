@@ -5,7 +5,6 @@ This interactive app serves as a tool to track and quantify the utility of unive
 This app was developed and maintained by Dr Yukai Zou (Y.Zou@soton.ac.uk).
 
 
-<a name="How-to"></a>
 # Quickstart
 
 ## 1. Sign In
@@ -28,7 +27,6 @@ To create new report, follow the steps below:
 
 <img src="img/booking-system-quickstart.png" alt="Quickstart" width="50%"/>
 
-<a name="logistics"></a>
 # Workflow and Expected Logistics
 
 <img src="img/scheduling-workflow.png" alt="Scheduling Workflow" width="50%"/>
@@ -45,9 +43,3 @@ Expected logistics are:
 4. Unused slots are released immediately so other studies may use
    - Scanning team reserves the right to remove slots that participant details are not provided timely
    - **Communicate closely between research/scanning team**
-
-<a name="acknowledgments"></a>
-# Acknowledgments
-
-<a href="https://www.southampton.ac.uk/"><img src="img/UoS-new-logo-590.png" alt="University of Southampton" width=250 hspace="20"/></a>
-<a href="https://www.uhs.nhs.uk/health-professionals/medical-physics/mri-physics"><img src="img/uhsnhslogo.jpg" alt="UHS NHS Foundation Trust" width=350 hspace="20"/></a>
